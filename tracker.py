@@ -21,7 +21,12 @@ def save_applications(applications: list) -> None:
 
 def add_application(company: str, position: str) -> None:
     applications = load_applications()
-    application = {"company": company, "position": position, "status": "applied", "applied_date": datetime.now().isoformat()}
+    application = {
+        "company": company,
+        "position": position,
+        "status": "applied",
+        "applied_date": datetime.now().isoformat(),
+    }
     applications.append(application)
     save_applications(applications)
 
