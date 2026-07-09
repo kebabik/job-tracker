@@ -1,0 +1,6 @@
+__pycache__/
+.pyc
+.venv/
+data.json
+test.py
+test_file.json
