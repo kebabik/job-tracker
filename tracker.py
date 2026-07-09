@@ -27,12 +27,12 @@ def add_application(company: str, position: str) -> None:
 
 
 def main() -> None:
-    new_company = sys.argv[2]
-    new_position = sys.argv[3]
     if (len(sys.argv) != 4 or sys.argv[1] != "add"):
         print("Usage: tracker.py add <company> <position>")
         sys.exit(1)
     else:
+        new_company = sys.argv[2]
+        new_position = sys.argv[3]
         add_application(new_company, new_position)
         print(f"Added entry: company: {new_company}, position: {new_position}")
 
