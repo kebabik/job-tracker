@@ -1,6 +1,6 @@
 import json
 import sys
-from datetime import date, datetime
+from datetime import datetime
 
 DATA_FILE = "data.json"
 
@@ -27,7 +27,7 @@ def add_application(company: str, position: str) -> None:
 
 
 def main() -> None:
-    if (len(sys.argv) != 4 or sys.argv[1] != "add"):
+    if len(sys.argv) != 4 or sys.argv[1] != "add":
         print("Usage: tracker.py add <company> <position>")
         sys.exit(1)
     else:
